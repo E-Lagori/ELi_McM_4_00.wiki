@@ -3,13 +3,13 @@
 # Provides Documentation for Preprocessor directives definition
 
 ## Definitions for SPI interface, Just use these words directly in the program
-* MISO // Master in Slave Out 
-* MOSI // Master out Slave in
-* SCLK // SPI Clock
+* MISO - Master in Slave Out 
+* MOSI - Master out Slave in
+* SCLK - SPI Clock
 
 ## Definitions for I2C interface, Just use these words directly in the program
-* SCL // I2C clock
-* SDA // Serial Data
+* SCL - I2C clock
+* SDA - Serial Data
 
 ## Definitions for Internal MUX, Use MCM_ESP32D_4_00_Setmux(uint8_t) to set the analog mux
 * MUX_S0
