@@ -11,7 +11,7 @@
 * SCL // I2C clock
 * SDA // Serial Data
 
-## Definitions for Internal MUX, Use MCM_ESP32D_4_00_Setmux(uint8_t) to set the MUX
+## Definitions for Internal MUX, Use MCM_ESP32D_4_00_Setmux(uint8_t) to set the analog mux
 * MUX_S0
 * MUX_S1
 * MUX_S2
