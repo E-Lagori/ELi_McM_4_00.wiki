@@ -2,6 +2,24 @@
 
 # Provides Documentation for Preprocessor directives definition
 
+## Definitions for control bus that can be used for Chip select, clock or any other digital functions
+* CtrlBUS_Q  - Input only
+* CtrlBUS_R  - Input only
+* CtrlBUS_S  - Input/output
+* CtrlBUS_T  - Input only
+* CtrlBUS_U  - Input only
+* CtrlBUS_V  - Input/output
+* CtrlBUS_W  - Input/output
+* CtrlBUS_X  - Input/output
+* CtrlBUS_Y  - Input/output
+* CtrlBUS_Z  - Input/output
+* CtrlBUS_AA - Input/output
+* CtrlBUS_AB - Input/output
+* CtrlBUS_AC - Input/output
+* CtrlBUS_AD - Input/output
+* CtrlBUS_AE - Input/output
+* CtrlBUS_AF - Input/output
+
 ## Definitions for SPI interface, Just use these words directly in the program
 * MISO - Master in Slave Out 
 * MOSI - Master out Slave in
