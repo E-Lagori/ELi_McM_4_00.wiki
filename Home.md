@@ -20,6 +20,42 @@
 * CtrlBUS_AE - Input/output
 * CtrlBUS_AF - Input/output
 
+## Definitions for input channel
+* I_A - Input channel A
+* I_B - Input channel B
+* I_C - Input channel C
+* I_D - Input channel D
+* I_E - Input channel E
+* I_F - Input channel F
+* I_G - Input channel G
+* I_H - Input channel H
+* I_I - Input channel I
+* I_J - Input channel J
+* I_K - Input channel K
+* I_L - Input channel L
+* I_M - Input channel M
+* I_N - Input channel N
+* I_O - Input channel O
+* I_P - Input channel P
+
+## Definition for output channel
+* O_A - Output channel A
+* O_B - Output channel B
+* O_C - Output channel C
+* O_D - Output channel D
+* O_E - Output channel E
+* O_F - Output channel F
+* O_G - Output channel G
+* O_H - Output channel H
+* O_I - Output channel I
+* O_J - Output channel J
+* O_K - Output channel K
+* O_L - Output channel L
+* O_M - Output channel M
+* O_N - Output channel N
+* O_O - Output channel O
+* O_P - Output channel P
+
 ## Definitions for SPI interface, Just use these words directly in the program
 * MISO - Master in Slave Out 
 * MOSI - Master out Slave in
@@ -61,5 +97,5 @@
 ## Functions
 ### int MCM_ESP32D_4_00_Setmux(uint8_t) 
 - Sets mux to the Input or output of the board. 
-> Input: McM_ESP32D_4_00_CH_A to McM_ESP32D_4_00_CH_P
+> Input: I_A to I_P OR O_A to O_P OR McM_ESP32D_4_00_CH_A to McM_ESP32D_4_00_CH_P
 
