@@ -95,7 +95,7 @@
 * McM_4_00_LED  -  On board LED
 
 ## Functions
-### int MCM_ESP32D_4_00_Setmux(uint8_t) 
+### int McM_ESP32D_4_00_Setmux(uint8_t) 
 - Sets mux to the Input or output of the board. 
 > Input: I_A to I_P OR O_A to O_P OR McM_ESP32D_4_00_CH_A to McM_ESP32D_4_00_CH_P
 
